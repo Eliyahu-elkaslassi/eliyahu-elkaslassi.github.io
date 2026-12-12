@@ -1,26 +1,8 @@
-{
-  "name": "המערכת האישית שלי — ניהול תורני ואישי",
-  "short_name": "המערכת שלי",
-  "description": "מעקב לימוד תורה, כספים, מעשרות, כרטיסי אשראי, כושר, תזכורות וקניות עם סנכרון ל-Google Sheets",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "orientation": "portrait",
-  "dir": "rtl",
-  "lang": "he",
-  "background_color": "#1e1b4b",
-  "theme_color": "#1e1b4b",
-  "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
-}
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.eliyahu.personalapp",
+        "sha256_cert_fingerprints": ["51:74:00:D1:C1:93:FB:55:89:F2:0B:7F:B5:87:03:A5:55:5C:46:12:FA:1A:D9:B3:31:18:D7:78:3C:87:D1:A2"]
+      }
+    }]
