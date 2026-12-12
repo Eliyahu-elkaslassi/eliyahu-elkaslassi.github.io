@@ -1,8 +1,11 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.eliyahu.personalapp",
-        "sha256_cert_fingerprints": ["51:74:00:D1:C1:93:FB:55:89:F2:0B:7F:B5:87:03:A5:55:5C:46:12:FA:1A:D9:B3:31:18:D7:78:3C:87:D1:A2"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.eliyahu.personalapp",
+      "sha256_cert_fingerprints":
+        ["9F:B9:E4:45:FE:B1:A3:EA:3C:5A:95:6A:B1:0F:98:B2:51:D3:A1:10:81:00:8C:03:BE:C0:6D:2F:1B:DC:5C:19"]
+    }
+  }
+]
